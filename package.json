@@ -1,11 +1,11 @@
 {
-  "name": "project-pets-are-friend",
+  "name": "project-pet-shelter",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-pets-are-friend/",
+    "build": "vite build --base=/project-pet-shelter/",
     "preview": "vite preview"
   },
   "devDependencies": {

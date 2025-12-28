@@ -30,8 +30,8 @@ npm або yarn
 ```npm -v```
 
 2️⃣ Клонування репозиторію\
-```git clone https://github.com/OleksiiMarushchak/project-pets-are-friend.git\``` \
-```cd project-pets-are-friend```
+```git clone https://github.com/OleksiiMarushchak/project-pet-shelter.git\``` \
+```cd project-pet-shelter```
 
 3️⃣ Встановлення залежностей\
 ```npm install```
