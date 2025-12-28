@@ -79,4 +79,4 @@ https://sweetalert2.github.io/#ajax-request`),Tc(e),typeof e.title=="string"&&(e
         rotateZ(${l.rotate?d?-M:M:0}deg)
         scale(${L})
       `;if(l.slideShadows){let k=c.querySelector(".swiper-slide-shadow");k||(k=st("cards",c)),k&&(k.style.opacity=Math.min(Math.max((Math.abs(f)-.5)/.5,0),1))}c.style.zIndex=-Math.abs(Math.round(r))+o.length;const S=Lt(l,c);S.style.transform=P}},setTransition:o=>{const a=e.slides.map(d=>We(d));a.forEach(d=>{d.style.transitionDuration=`${o}ms`,d.querySelectorAll(".swiper-slide-shadow").forEach(l=>{l.style.transitionDuration=`${o}ms`})}),cn({swiper:e,duration:o,transformElements:a})},perspective:()=>!0,overwriteParams:()=>({_loopSwapReset:!1,watchSlidesProgress:!0,loopAdditionalSlides:e.params.cardsEffect.rotate?3:2,centeredSlides:!0,virtualTranslate:!e.params.cssMode})})}const Mu=[Zd,Qd,eu,tu,nu,su,iu,ou,au,ru,lu,cu,du,uu,fu,pu,yu,wu,Eu,xu,Su,Tu,Cu];we.use(Mu);export{tu as N,Lu as P,$n as S,ne as a,we as b,nu as c,Pu as i};
-//# sourceMappingURL=vendor-B8egMXlJ.js.map
+//# sourceMappingURL=vendor-spM20JO1.js.map
